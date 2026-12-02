@@ -1,0 +1,7 @@
+1: No link tem um "+ ID", sua escrita está errada
+2: Falta da palavra-chave async na linha 1
+3: Falta do await no fetch url
+4: Propriedade errado post.titulo
+5: Não seria console.erro 
+6: Problema "if (resposta.ok)
+7: O json na linha 11 foi chamado incorretamente
